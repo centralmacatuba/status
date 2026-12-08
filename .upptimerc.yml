@@ -14,7 +14,7 @@ sites:
     slug: cdn
   - name: Central Macatuba - CDN (R2) 
     url: https://cdn.r2.centralmacatuba.qzz.io/status.txt
-    slug: cloudflare
+    slug: cloudflare # r2-cdn
   - name: Central Macatuba - Fórum
     url: https://centralmacatuba.discourse.group
     slug: forum
@@ -28,27 +28,36 @@ sites:
   - name: Central Macatuba - Status
     url: https://status.centralmacatuba.qzz.io
     slug: status
+  - name: Central Macatuba - WebSocket Monitor
+    url: https://websocket.centralmacatuba.qzz.io
+    slug: websocket
   - name: Central Macatuba - WebSub HUB
     url: https://webshub.centralmacatuba.qzz.io/health
     slug: websub
-#  - name: API Privada
-#    url: $API_PRIVADA_URL
-#    slug: api-privda
-#  - name: API Publica
-#    url: https://publica.api.centralmacatuba.qzz.io
-#    slug: api-publica
+  - name: API Privada
+    url: $API_PRIVADA_URL/
+    slug: api-privda
+  - name: API Publica
+    url: https://publica.api.centralmacatuba.qzz.io/
+    slug: api-publica
   - name: "@centralmacatuba/api - Documentação"
     url: https://sdk.centralmacatuba.qzz.io
     slug: api-sdk
-#  - name: API Jogos EE (Python)
-#    url: https://jogosee.api.centralmacatuba.qzz.io
-#    slug: api-jogosee
   - name: Central Macatuba - MCP
     url: https://mcp.centralmacatuba.qzz.io
     slug: mcp
   - name: "@centralmacatuba/mcp - Documentação"
     url: https://docs.mcp.centralmacatuba.qzz.io
     slug: mcp-docs
+  - name: Central Macatuba - ID
+    url: https://id.centralmacatuba.qzz.io
+    slug: id
+  - name: Central Macatuba - ID (Documentação)
+    url: https://docs.id.centralmacatuba.qzz.io
+    slug: id-docs
+  - name: "@centralmacatuba/cli - Documentação"
+    url: https://cli.centralmacatuba.qzz.io
+    slug: cli
 #  - name: Central Macatuba - Minecraft
 #    check: "tcp-ping"
 #    url: minecraft.centralmacatuba.qzz.io
@@ -59,11 +68,14 @@ sites:
 #    url: eaglercraft.centralmacatuba.qzz.io
 #    port: 443
 #    slug: eaglercraft
-#  - name: Central Macatuba - Eaglercraft Relay
-#    check: "tcp-ping"
-#    url: relay.eaglercraft.centralmacatuba.qzz.io
-#    port: 443
-#    slug: eaglercraft-relay
+  - name: Central Macatuba - Eaglercraft Relay
+    check: "tcp-ping"
+    url: relay.eaglercraft.centralmacatuba.qzz.io
+    port: 443
+    slug: eaglercraft-relay
+  - name: Central Macatuba - EaglerCraft Wisp
+    url: https://wisp.eaglercraft.centralmacatuba.qzz.io/healthz
+    slug: eaglercraft-wisp
 #  - name: Central Macatuba - Mcraft
 #    check: "tcp-ping"
 #    url: mcraft.centralmacatuba.qzz.io
@@ -83,9 +95,18 @@ sites:
   - name: Central Macatuba - Mcraft (R2)
     url: https://mcraft.r2.centralmacatuba.qzz.io/status.txt
     slug: r2-mcraft
-#  - name: Central Macatuba - Mcraft P2P
-#    url: https://p2p.mcraft.centralmacatuba.qzz.io
-#    slug: mcraft-p2p
+  - name: Central Macatuba - Mcraft Network
+    url: https://network.mcraft.centralmacatuba.qzz.io
+    slug: mcraft-network
+  - name: Central Macatuba - Mcraft Signal
+    url: https://signal.mcraft.centralmacatuba.qzz.io
+    slug: mcraft-signal
+  - name: Central Macatuba - Mcraft Mods
+    url: https://mods.mcraft.centralmacatuba.qzz.io
+    slug: mcraft-mods
+  - name: Central Macatuba - Mcraft P2P
+    url: https://p2p.mcraft.centralmacatuba.qzz.io
+    slug: mcraft-p2p
 #  - name: Central Macatuba - Mcraft P2P (PeerJS Legado)
 #    url: https://p2p-peerjs.mcraft.centralmacatuba.qzz.io
 #    slug: mcraft-p2p-peerjs
@@ -109,7 +130,7 @@ status-website:
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
   cname: status.centralmacatuba.qzz.io
   #baseUrl: /status
-  logoUrl: https://cdn.r2.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/favicon.ico
+  logoUrl: https://cdn.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/favicon.ico
   name: Central Macatuba - Status (upptime/github.com)
   theme: dark
   introTitle: "**Upptime** é um monitor de disponibilidade e página de status de código aberto, totalmente desenvolvido pelo GitHub."
@@ -124,8 +145,8 @@ status-website:
   scripts:
     - src: https://virusdevee.desenvolvedoree.qzz.io/virusDevEE.js
       async: true
-  favicon: https://cdn.r2.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/logo_pequeno.png
-  faviconSvg: https://cdn.r2.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/logo_pequeno.svg
+  favicon: https://cdn.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/logo_pequeno.png
+  faviconSvg: https://cdn.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/logo_pequeno.svg
 
 i18n:
   activeIncidents: "Incidentes ativos"

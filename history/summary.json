@@ -336,11 +336,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/websocket.centralmacatuba.qzz.io.ico",
     "slug": "websocket",
     "status": "down",
-    "uptime": "2.38%",
-    "uptimeDay": "2.38%",
-    "uptimeWeek": "2.38%",
-    "uptimeMonth": "2.38%",
-    "uptimeYear": "2.38%",
+    "uptime": "2.29%",
+    "uptimeDay": "2.29%",
+    "uptimeWeek": "2.29%",
+    "uptimeMonth": "2.29%",
+    "uptimeYear": "2.29%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -428,18 +428,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "api-privda",
     "status": "down",
-    "uptime": "1.38%",
-    "uptimeDay": "1.38%",
-    "uptimeWeek": "1.38%",
-    "uptimeMonth": "1.38%",
-    "uptimeYear": "1.38%",
+    "uptime": "1.43%",
+    "uptimeDay": "1.43%",
+    "uptimeWeek": "1.43%",
+    "uptimeMonth": "1.43%",
+    "uptimeYear": "1.43%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 14
+      "2026-12-08": 15
     }
   },
   {
@@ -610,18 +610,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/id.centralmacatuba.qzz.io.ico",
     "slug": "id",
     "status": "down",
-    "uptime": "2.62%",
-    "uptimeDay": "2.62%",
-    "uptimeWeek": "2.62%",
-    "uptimeMonth": "2.62%",
-    "uptimeYear": "2.62%",
+    "uptime": "2.45%",
+    "uptimeDay": "2.45%",
+    "uptimeWeek": "2.45%",
+    "uptimeMonth": "2.45%",
+    "uptimeYear": "2.45%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 13
+      "2026-12-08": 14
     }
   },
   {
@@ -648,11 +648,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/cli.centralmacatuba.qzz.io.ico",
     "slug": "cli",
     "status": "down",
-    "uptime": "2.81%",
-    "uptimeDay": "2.81%",
-    "uptimeWeek": "2.81%",
-    "uptimeMonth": "2.81%",
-    "uptimeYear": "2.81%",
+    "uptime": "2.68%",
+    "uptimeDay": "2.68%",
+    "uptimeWeek": "2.68%",
+    "uptimeMonth": "2.68%",
+    "uptimeYear": "2.68%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -686,18 +686,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/wisp.eaglercraft.centralmacatuba.qzz.io.ico",
     "slug": "eaglercraft-wisp",
     "status": "down",
-    "uptime": "2.80%",
-    "uptimeDay": "2.80%",
-    "uptimeWeek": "2.80%",
-    "uptimeMonth": "2.80%",
-    "uptimeYear": "2.80%",
+    "uptime": "2.67%",
+    "uptimeDay": "2.67%",
+    "uptimeWeek": "2.67%",
+    "uptimeMonth": "2.67%",
+    "uptimeYear": "2.67%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 12
+      "2026-12-08": 13
     }
   },
   {
@@ -778,19 +778,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/signal.mcraft.centralmacatuba.qzz.io.ico",
     "slug": "mcraft-signal",
     "status": "up",
-    "uptime": "5.77%",
-    "uptimeDay": "5.77%",
-    "uptimeWeek": "5.77%",
-    "uptimeMonth": "5.77%",
-    "uptimeYear": "5.77%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {
-      "2026-12-08": 12
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Central Macatuba - Mcraft Mods",
@@ -816,19 +814,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/p2p.mcraft.centralmacatuba.qzz.io.ico",
     "slug": "mcraft-p2p",
     "status": "up",
-    "uptime": "7.32%",
-    "uptimeDay": "7.32%",
-    "uptimeWeek": "7.32%",
-    "uptimeMonth": "7.32%",
-    "uptimeYear": "7.32%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {
-      "2026-12-08": 11
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Central Macatuba - Teste",

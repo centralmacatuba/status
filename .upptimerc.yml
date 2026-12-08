@@ -35,7 +35,7 @@ sites:
     url: https://webshub.centralmacatuba.qzz.io/health
     slug: websub
   - name: API Privada
-    url: $API_PRIVADA_URL/
+    url: "$API_PRIVADA_URL"/
     slug: api-privda
   - name: API Publica
     url: https://publica.api.centralmacatuba.qzz.io/
@@ -99,16 +99,16 @@ sites:
     url: https://network.mcraft.centralmacatuba.qzz.io
     slug: mcraft-network
   - name: Central Macatuba - Mcraft Signal
-    url: https://signal.mcraft.centralmacatuba.qzz.io
+    url: https://signal.mcraft.centralmacatuba.qzz.io/health
     slug: mcraft-signal
   - name: Central Macatuba - Mcraft Mods
     url: https://mods.mcraft.centralmacatuba.qzz.io
     slug: mcraft-mods
   - name: Central Macatuba - Mcraft P2P
-    url: https://p2p.mcraft.centralmacatuba.qzz.io
+    url: https://p2p.mcraft.centralmacatuba.qzz.io/health
     slug: mcraft-p2p
 #  - name: Central Macatuba - Mcraft P2P (PeerJS Legado)
-#    url: https://p2p-peerjs.mcraft.centralmacatuba.qzz.io
+#    url: https://p2p-peerjs.mcraft.centralmacatuba.qzz.io/health
 #    slug: mcraft-p2p-peerjs
 #  - name: Central Macatuba - Jogos EE
 #    url: https://jogosee.centralmacatuba.qzz.io

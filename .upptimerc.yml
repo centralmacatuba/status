@@ -35,7 +35,7 @@ sites:
     url: https://webshub.centralmacatuba.qzz.io/health"$PREVIEW_TOKEN"
     slug: websub
   - name: API Privada
-    url: "$API_PRIVADA_URL"/"$PREVIEW_TOKEN"
+    url: "$API_PRIVADA_URL/$PREVIEW_TOKEN"
     slug: api-privda
   - name: API Publica
     url: https://publica.api.centralmacatuba.qzz.io/"$PREVIEW_TOKEN"

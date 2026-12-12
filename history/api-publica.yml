@@ -1,7 +1,7 @@
-url: https://publica.api.centralmacatuba.qzz.io/
-status: up
-code: 200
-responseTime: 152
-lastUpdated: 2026-12-12T12:13:37.303Z
+url: https://publica.api.centralmacatuba.qzz.io/$PREVIEW_TOKEN
+status: down
+code: 503
+responseTime: 94
+lastUpdated: 2026-12-12T13:40:16.121Z
 startTime: 2026-12-08T15:12:41.000Z
 generator: Upptime <https://github.com/upptime/upptime>

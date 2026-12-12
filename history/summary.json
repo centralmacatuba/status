@@ -190,9 +190,9 @@
     "slug": "wiki",
     "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "98.37%",
-    "uptimeWeek": "99.77%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "98.32%",
+    "uptimeWeek": "99.76%",
+    "uptimeMonth": "99.94%",
     "uptimeYear": "99.97%",
     "time": 0,
     "timeDay": 0,
@@ -282,7 +282,7 @@
       "2026-10-02": 1440,
       "2026-10-01": 1440,
       "2026-09-30": 236,
-      "2026-12-12": 830,
+      "2026-12-12": 831,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -358,7 +358,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 830,
+      "2026-12-12": 831,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -382,7 +382,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 830,
+      "2026-12-12": 831,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -458,7 +458,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 830,
+      "2026-12-12": 831,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -504,7 +504,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 830,
+      "2026-12-12": 831,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -597,7 +597,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 830,
+      "2026-12-12": 831,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -654,7 +654,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 830,
+      "2026-12-12": 831,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -696,7 +696,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 830,
+      "2026-12-12": 831,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -727,19 +727,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/texture.proxy.mcraft.centralmacatuba.qzz.io.ico",
     "slug": "mcraft-proxy-texture",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.44%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {
-      "2026-12-12": 8
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Central Macatuba - Mcraft Maps",
@@ -747,19 +745,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/maps.mcraft.centralmacatuba.qzz.io.ico",
     "slug": "mcraft-maps",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.45%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {
-      "2026-12-12": 8
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Central Macatuba - Mcraft (R2)",
@@ -767,19 +763,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/mcraft.r2.centralmacatuba.qzz.io.ico",
     "slug": "r2-mcraft",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.46%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {
-      "2026-12-12": 8
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Central Macatuba - Mcraft Network",
@@ -787,19 +781,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/network.mcraft.centralmacatuba.qzz.io.ico",
     "slug": "mcraft-network",
     "status": "up",
-    "uptime": "99.87%",
-    "uptimeDay": "99.48%",
-    "uptimeWeek": "99.87%",
-    "uptimeMonth": "99.87%",
-    "uptimeYear": "99.87%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {
-      "2026-12-12": 8
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Central Macatuba - Mcraft Signal",
@@ -807,19 +799,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/signal.mcraft.centralmacatuba.qzz.io.ico",
     "slug": "mcraft-signal",
     "status": "up",
-    "uptime": "99.87%",
-    "uptimeDay": "99.49%",
-    "uptimeWeek": "99.87%",
-    "uptimeMonth": "99.87%",
-    "uptimeYear": "99.87%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {
-      "2026-12-12": 7
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Central Macatuba - Mcraft Mods",
@@ -827,19 +817,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/mods.mcraft.centralmacatuba.qzz.io.ico",
     "slug": "mcraft-mods",
     "status": "up",
-    "uptime": "99.87%",
-    "uptimeDay": "99.50%",
-    "uptimeWeek": "99.87%",
-    "uptimeMonth": "99.87%",
-    "uptimeYear": "99.87%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {
-      "2026-12-12": 7
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Central Macatuba - Mcraft P2P",
@@ -866,9 +854,9 @@
     "slug": "teste",
     "status": "up",
     "uptime": "91.51%",
-    "uptimeDay": "99.53%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "91.51%",
     "time": 0,
     "timeDay": 0,
@@ -913,8 +901,7 @@
       "2026-08-19": 28,
       "2026-08-21": 28,
       "2026-08-25": 144,
-      "2026-10-31": 397,
-      "2026-12-12": 7
+      "2026-10-31": 397
     }
   }
 ]

@@ -1,15 +1,15 @@
 [
   {
     "name": "Site principal",
-    "url": "https://centralmacatuba.qzz.io",
+    "url": "https://centralmacatuba.qzz.io/$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/centralmacatuba.qzz.io.ico",
     "slug": "principal",
-    "status": "up",
-    "uptime": "92.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "92.97%",
+    "status": "down",
+    "uptime": "92.99%",
+    "uptimeDay": "98.77%",
+    "uptimeWeek": "99.82%",
+    "uptimeMonth": "99.96%",
+    "uptimeYear": "92.99%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -45,20 +45,21 @@
       "2026-08-18": 1440,
       "2026-08-17": 536,
       "2026-08-26": 44,
-      "2026-10-30": 273
+      "2026-10-30": 273,
+      "2026-12-12": 18
     }
   },
   {
     "name": "Site principal (segundario)",
-    "url": "https://centralmacatuba.dpdns.org",
+    "url": "https://centralmacatuba.dpdns.org/$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/centralmacatuba.dpdns.org.ico",
     "slug": "segundario",
-    "status": "up",
-    "uptime": "95.19%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "95.19%",
+    "status": "down",
+    "uptime": "95.20%",
+    "uptimeDay": "98.79%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
+    "uptimeYear": "95.20%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -100,20 +101,21 @@
       "2026-10-30": 273,
       "2026-10-31": 398,
       "2026-11-01": 429,
-      "2026-11-02": 353
+      "2026-11-02": 353,
+      "2026-12-12": 17
     }
   },
   {
     "name": "Central Macatuba - CDN",
-    "url": "https://cdn.centralmacatuba.qzz.io",
+    "url": "https://cdn.centralmacatuba.qzz.io/$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/cdn.centralmacatuba.qzz.io.ico",
     "slug": "cdn",
-    "status": "up",
-    "uptime": "95.54%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "95.54%",
+    "status": "down",
+    "uptime": "95.55%",
+    "uptimeDay": "98.80%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
+    "uptimeYear": "95.55%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -139,7 +141,8 @@
       "2026-04-18": 42,
       "2026-08-15": 17,
       "2026-08-17": 29,
-      "2026-08-25": 46
+      "2026-08-25": 46,
+      "2026-12-12": 17
     }
   },
   {
@@ -147,18 +150,20 @@
     "url": "https://cdn.r2.centralmacatuba.qzz.io/status.txt",
     "icon": "https://icons.duckduckgo.com/ip3/cdn.r2.centralmacatuba.qzz.io.ico",
     "slug": "cloudflare",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.82%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "100.00%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-12": 17
+    }
   },
   {
     "name": "Central Macatuba - Fórum",
@@ -180,21 +185,23 @@
   },
   {
     "name": "Wiki - Serviços Macatuba",
-    "url": "https://wiki.servicos.centralmacatuba.dpdns.org/wiki/P%C3%A1gina_principal",
+    "url": "https://wiki.servicos.centralmacatuba.dpdns.org/wiki/P%C3%A1gina_principal$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/wiki.servicos.centralmacatuba.dpdns.org.ico",
     "slug": "wiki",
     "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.98%",
+    "uptimeDay": "98.83%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
+    "uptimeYear": "99.98%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-12": 17
+    }
   },
   {
     "name": "Central Macatuba - Status",
@@ -275,7 +282,8 @@
       "2026-10-02": 1440,
       "2026-10-01": 1440,
       "2026-09-30": 236,
-      "2026-12-11": 816,
+      "2026-12-12": 824,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -350,7 +358,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 816,
+      "2026-12-12": 824,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 528
@@ -358,7 +367,7 @@
   },
   {
     "name": "Central Macatuba - WebSub HUB",
-    "url": "https://webshub.centralmacatuba.qzz.io/health",
+    "url": "https://webshub.centralmacatuba.qzz.io/health$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/webshub.centralmacatuba.qzz.io.ico",
     "slug": "websub",
     "status": "down",
@@ -373,7 +382,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 816,
+      "2026-12-12": 824,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -433,7 +443,7 @@
   },
   {
     "name": "API Privada",
-    "url": "$API_PRIVADA_URL/",
+    "url": "$API_PRIVADA_URL/$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "api-privda",
     "status": "down",
@@ -448,7 +458,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 816,
+      "2026-12-12": 824,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 527
@@ -456,15 +467,15 @@
   },
   {
     "name": "API Publica",
-    "url": "https://publica.api.centralmacatuba.qzz.io/",
+    "url": "https://publica.api.centralmacatuba.qzz.io/$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/publica.api.centralmacatuba.qzz.io.ico",
     "slug": "api-publica",
-    "status": "up",
-    "uptime": "91.72%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "91.72%",
+    "status": "down",
+    "uptime": "93.55%",
+    "uptimeDay": "98.91%",
+    "uptimeWeek": "99.72%",
+    "uptimeMonth": "99.72%",
+    "uptimeYear": "93.55%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -472,7 +483,8 @@
     "timeYear": 0,
     "dailyMinutesDown": {
       "2026-10-01": 114,
-      "2026-09-30": 236
+      "2026-09-30": 236,
+      "2026-12-12": 16
     }
   },
   {
@@ -492,7 +504,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 816,
+      "2026-12-12": 824,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -533,15 +546,15 @@
   },
   {
     "name": "Central Macatuba - MCP",
-    "url": "https://mcp.centralmacatuba.qzz.io",
+    "url": "https://mcp.centralmacatuba.qzz.io/$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.centralmacatuba.qzz.io.ico",
     "slug": "mcp",
-    "status": "up",
-    "uptime": "95.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "95.57%",
+    "status": "down",
+    "uptime": "95.58%",
+    "uptimeDay": "98.94%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "95.58%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -563,7 +576,8 @@
       "2026-02-09": 1440,
       "2026-02-08": 1440,
       "2026-02-07": 494,
-      "2026-08-17": 29
+      "2026-08-17": 29,
+      "2026-12-12": 15
     }
   },
   {
@@ -583,7 +597,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 816,
+      "2026-12-12": 824,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -624,7 +639,7 @@
   },
   {
     "name": "Central Macatuba - ID",
-    "url": "https://id.centralmacatuba.qzz.io",
+    "url": "https://id.centralmacatuba.qzz.io/$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/id.centralmacatuba.qzz.io.ico",
     "slug": "id",
     "status": "down",
@@ -639,7 +654,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 816,
+      "2026-12-12": 824,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 527
@@ -680,7 +696,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 816,
+      "2026-12-12": 824,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 526
@@ -705,55 +722,34 @@
     "dailyMinutesDown": {}
   },
   {
-    "name": "Central Macatuba - EaglerCraft Wisp",
-    "url": "https://wisp.eaglercraft.centralmacatuba.qzz.io/healthz",
-    "icon": "https://icons.duckduckgo.com/ip3/wisp.eaglercraft.centralmacatuba.qzz.io.ico",
-    "slug": "eaglercraft-wisp",
+    "name": "Central Macatuba - Mcraft Proxy Texture",
+    "url": "https://texture.proxy.mcraft.centralmacatuba.qzz.io/$PREVIEW_TOKEN",
+    "icon": "https://icons.duckduckgo.com/ip3/texture.proxy.mcraft.centralmacatuba.qzz.io.ico",
+    "slug": "mcraft-proxy-texture",
     "status": "down",
-    "uptime": "0.01%",
-    "uptimeDay": "0.00%",
-    "uptimeWeek": "0.01%",
-    "uptimeMonth": "0.01%",
-    "uptimeYear": "0.01%",
+    "uptime": "100.00%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 817,
-      "2026-12-10": 1440,
-      "2026-12-09": 1440,
-      "2026-12-08": 526
+      "2026-12-12": 2
     }
   },
   {
-    "name": "Central Macatuba - Mcraft Proxy Texture",
-    "url": "https://texture.proxy.mcraft.centralmacatuba.qzz.io",
-    "icon": "https://icons.duckduckgo.com/ip3/texture.proxy.mcraft.centralmacatuba.qzz.io.ico",
-    "slug": "mcraft-proxy-texture",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 0,
-    "timeDay": 0,
-    "timeWeek": 0,
-    "timeMonth": 0,
-    "timeYear": 0,
-    "dailyMinutesDown": {}
-  },
-  {
     "name": "Central Macatuba - Mcraft Maps",
-    "url": "https://maps.mcraft.centralmacatuba.qzz.io",
+    "url": "https://maps.mcraft.centralmacatuba.qzz.io/$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/maps.mcraft.centralmacatuba.qzz.io.ico",
     "slug": "mcraft-maps",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 0,
@@ -761,17 +757,19 @@
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-12": 2
+    }
   },
   {
     "name": "Central Macatuba - Mcraft (R2)",
     "url": "https://mcraft.r2.centralmacatuba.qzz.io/status.txt",
     "icon": "https://icons.duckduckgo.com/ip3/mcraft.r2.centralmacatuba.qzz.io.ico",
     "slug": "r2-mcraft",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 0,
@@ -779,61 +777,69 @@
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-12": 2
+    }
   },
   {
     "name": "Central Macatuba - Mcraft Network",
-    "url": "https://network.mcraft.centralmacatuba.qzz.io",
+    "url": "https://network.mcraft.centralmacatuba.qzz.io/$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/network.mcraft.centralmacatuba.qzz.io.ico",
     "slug": "mcraft-network",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.98%",
+    "uptimeDay": "99.90%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.98%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-12": 1
+    }
   },
   {
     "name": "Central Macatuba - Mcraft Signal",
-    "url": "https://signal.mcraft.centralmacatuba.qzz.io/health",
+    "url": "https://signal.mcraft.centralmacatuba.qzz.io/health$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/signal.mcraft.centralmacatuba.qzz.io.ico",
     "slug": "mcraft-signal",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.98%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.98%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-12": 1
+    }
   },
   {
     "name": "Central Macatuba - Mcraft Mods",
-    "url": "https://mods.mcraft.centralmacatuba.qzz.io",
+    "url": "https://mods.mcraft.centralmacatuba.qzz.io/$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/mods.mcraft.centralmacatuba.qzz.io.ico",
     "slug": "mcraft-mods",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.98%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.98%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-12": 1
+    }
   },
   {
     "name": "Central Macatuba - Mcraft P2P",
@@ -855,15 +861,15 @@
   },
   {
     "name": "Central Macatuba - Teste",
-    "url": "https://teste.centralmacatuba.dpdns.org",
+    "url": "https://teste.centralmacatuba.dpdns.org/$PREVIEW_TOKEN",
     "icon": "https://icons.duckduckgo.com/ip3/teste.centralmacatuba.dpdns.org.ico",
     "slug": "teste",
-    "status": "up",
-    "uptime": "91.48%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "91.51%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "91.48%",
+    "uptimeYear": "91.51%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -907,7 +913,8 @@
       "2026-08-19": 28,
       "2026-08-21": 28,
       "2026-08-25": 144,
-      "2026-10-31": 397
+      "2026-10-31": 397,
+      "2026-12-12": 0
     }
   }
 ]

@@ -1,7 +1,7 @@
 url: https://signal.mcraft.centralmacatuba.qzz.io/health$PREVIEW_TOKEN
-status: down
-code: 503
-responseTime: 167
-lastUpdated: 2026-12-12T13:42:40.611Z
+status: up
+code: 200
+responseTime: 117
+lastUpdated: 2026-12-12T13:49:59.507Z
 startTime: 2026-12-08T15:14:23.666Z
 generator: Upptime <https://github.com/upptime/upptime>

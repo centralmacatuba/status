@@ -4,7 +4,7 @@ repo: status # The name of this repository
 
 sites:
   - name: Site principal
-    url: 'https://centralmacatuba.qzz.io/$PREVIEW_TOKEN"
+    url: "https://centralmacatuba.qzz.io/$PREVIEW_TOKEN"
     slug: principal
   - name: Site principal (segundario)
     url: "https://centralmacatuba.dpdns.org/$PREVIEW_TOKEN"
@@ -73,9 +73,9 @@ sites:
     url: relay.eaglercraft.centralmacatuba.qzz.io
     port: 443
     slug: eaglercraft-relay
-  - name: Central Macatuba - EaglerCraft Wisp
-    url: https://wisp.eaglercraft.centralmacatuba.qzz.io/healthz
-    slug: eaglercraft-wisp
+#  - name: Central Macatuba - EaglerCraft Wisp
+#    url: https://wisp.eaglercraft.centralmacatuba.qzz.io/healthz
+#    slug: eaglercraft-wisp
 #  - name: Central Macatuba - Mcraft
 #    check: "tcp-ping"
 #    url: mcraft.centralmacatuba.qzz.io

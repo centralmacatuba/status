@@ -1,7 +1,7 @@
 url: https://network.mcraft.centralmacatuba.qzz.io/$PREVIEW_TOKEN
-status: down
-code: 503
-responseTime: 171
-lastUpdated: 2026-12-12T13:42:25.370Z
+status: up
+code: 200
+responseTime: 159
+lastUpdated: 2026-12-12T13:49:56.211Z
 startTime: 2026-12-08T15:14:23.258Z
 generator: Upptime <https://github.com/upptime/upptime>

@@ -114,7 +114,7 @@ sites:
 #    url: https://jogosee.centralmacatuba.qzz.io
 #    slug: jogosee
   - name: Central Macatuba - Teste
-    url: https://teste.centralmacatuba.dpdns.org/"$PREVIEW_TOKEN"
+    url: "https://teste.centralmacatuba.dpdns.org/$PREVIEW_TOKEN"
     slug: teste
 
 secrets:

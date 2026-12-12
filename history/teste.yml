@@ -1,7 +1,7 @@
 url: https://teste.centralmacatuba.dpdns.org/$PREVIEW_TOKEN
-status: down
-code: 503
-responseTime: 75
-lastUpdated: 2026-12-12T13:43:22.311Z
+status: up
+code: 200
+responseTime: 293
+lastUpdated: 2026-12-12T13:50:06.353Z
 startTime: 2026-01-25T19:26:52.738Z
 generator: Upptime <https://github.com/upptime/upptime>

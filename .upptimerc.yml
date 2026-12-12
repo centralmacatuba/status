@@ -13,7 +13,7 @@ sites:
     url: "https://cdn.centralmacatuba.qzz.io/$PREVIEW_TOKEN"
     slug: cdn
   - name: Central Macatuba - CDN (R2) 
-    url: https://cdn.r2.centralmacatuba.qzz.io/status.txt
+    url: "https://cdn.r2.centralmacatuba.qzz.io/status.txt$PREVIEW_TOKEN"
     slug: cloudflare # r2-cdn
   - name: Central Macatuba - Fórum
     url: https://centralmacatuba.discourse.group
@@ -93,7 +93,7 @@ sites:
     url: "https://maps.mcraft.centralmacatuba.qzz.io/$PREVIEW_TOKEN"
     slug: mcraft-maps
   - name: Central Macatuba - Mcraft (R2)
-    url: https://mcraft.r2.centralmacatuba.qzz.io/status.txt
+    url: "https://mcraft.r2.centralmacatuba.qzz.io/status.txt$PREVIEW_TOKEN"
     slug: r2-mcraft
   - name: Central Macatuba - Mcraft Network
     url: "https://network.mcraft.centralmacatuba.qzz.io/$PREVIEW_TOKEN"

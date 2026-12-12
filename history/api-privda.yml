@@ -1,7 +1,7 @@
-url: $API_PRIVADA_URL/
+url: $API_PRIVADA_URL/$PREVIEW_TOKEN
 status: down
-code: 500
-responseTime: 176
-lastUpdated: 2026-12-12T12:13:37.131Z
+code: 503
+responseTime: 69
+lastUpdated: 2026-12-12T13:40:03.801Z
 startTime: 2026-12-08T15:12:25.317Z
 generator: Upptime <https://github.com/upptime/upptime>

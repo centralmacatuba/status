@@ -185,22 +185,22 @@
   },
   {
     "name": "Wiki - Serviços Macatuba",
-    "url": "https://wiki.servicos.centralmacatuba.dpdns.org/wiki/P%C3%A1gina_principal$PREVIEW_TOKEN",
-    "icon": "https://icons.duckduckgo.com/ip3/wiki.servicos.centralmacatuba.dpdns.org.ico",
+    "url": "https://centralmacatuba.miraheze.org/wiki/P%C3%A1gina_principal",
+    "icon": "https://icons.duckduckgo.com/ip3/centralmacatuba.miraheze.org.ico",
     "slug": "wiki",
     "status": "up",
-    "uptime": "99.97%",
-    "uptimeDay": "98.32%",
-    "uptimeWeek": "99.76%",
-    "uptimeMonth": "99.94%",
-    "uptimeYear": "99.97%",
+    "uptime": "99.96%",
+    "uptimeDay": "97.97%",
+    "uptimeWeek": "99.71%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "99.96%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 24
+      "2026-12-12": 29
     }
   },
   {
@@ -282,7 +282,7 @@
       "2026-10-02": 1440,
       "2026-10-01": 1440,
       "2026-09-30": 236,
-      "2026-12-12": 831,
+      "2026-12-12": 836,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -358,7 +358,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 831,
+      "2026-12-12": 836,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -382,7 +382,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 831,
+      "2026-12-12": 836,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -458,7 +458,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 831,
+      "2026-12-12": 836,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -471,11 +471,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/publica.api.centralmacatuba.qzz.io.ico",
     "slug": "api-publica",
     "status": "up",
-    "uptime": "93.47%",
+    "uptime": "93.48%",
     "uptimeDay": "98.56%",
-    "uptimeWeek": "99.63%",
-    "uptimeMonth": "99.63%",
-    "uptimeYear": "93.47%",
+    "uptimeWeek": "99.64%",
+    "uptimeMonth": "99.64%",
+    "uptimeYear": "93.48%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -504,7 +504,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 831,
+      "2026-12-12": 836,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -597,7 +597,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 831,
+      "2026-12-12": 836,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -654,7 +654,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 831,
+      "2026-12-12": 836,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -696,7 +696,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 831,
+      "2026-12-12": 836,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,

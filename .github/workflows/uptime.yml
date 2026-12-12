@@ -54,4 +54,4 @@ jobs:
         env:
           GH_PAT: ${{ steps.app_token.outputs.token || secrets.GH_PAT || github.token }}
           # Configure the secret allowlist in .upptimerc.yml; do not edit this workflow directly.
-          SECRETS_CONTEXT: '{"API_PRIVADA_URL":${{ toJson(secrets.API_PRIVADA_URL) }}}'
+          SECRETS_CONTEXT: '{"API_PRIVADA_URL":${{ toJson(secrets.API_PRIVADA_URL) }},"PREVIEW_TOKEN":${{ toJson(secrets.PREVIEW_TOKEN) }}}'

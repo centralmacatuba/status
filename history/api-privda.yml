@@ -1,7 +1,7 @@
 url: $API_PRIVADA_URL/$PREVIEW_TOKEN
 status: up
 code: 200
-responseTime: 555
-lastUpdated: 2026-12-15T16:30:56.647Z
+responseTime: 194
+lastUpdated: 2026-12-16T10:07:11.986Z
 startTime: 2026-12-08T15:12:25.317Z
 generator: Upptime <https://github.com/upptime/upptime>

@@ -1,7 +1,7 @@
 url: https://p2p.mcraft.centralmacatuba.qzz.io/health
-status: up
-code: 200
-responseTime: 315
-lastUpdated: 2026-12-22T03:43:21.729Z
+status: down
+code: 429
+responseTime: 43
+lastUpdated: 2026-12-22T13:01:14.147Z
 startTime: 2026-12-08T15:14:40.184Z
 generator: Upptime <https://github.com/upptime/upptime>

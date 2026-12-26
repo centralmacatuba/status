@@ -116,17 +116,8 @@ sites:
 #    url: https://jogosee.centralmacatuba.qzz.io
 #    slug: jogosee
 #    # Fora do monitoramento: JogosEE continua em desenvolvimento (26/12/2026).
-  - name: Central Macatuba - HOST
-    url: https://host.centralmacatuba.qzz.io
-    slug: host
-  - name: Central Macatuba - HOST (Dashboard)
-    url: https://dash.host.centralmacatuba.qzz.io
-    slug: host-dash
-  - name: Central Macatuba - HOST (API)
-    url: https://api.host.centralmacatuba.qzz.io
-    slug: host-api
   - name: Central Macatuba - Admin
-    url: https://admin.centralmacatuba.qzz.io
+    url: "$ADMIN_URL"
     slug: admin
     expectedStatusCodes:
       - 200
@@ -146,6 +137,7 @@ sites:
 
 secrets:
   - API_PRIVADA_URL
+  - ADMIN_URL
 
 assignees:
   - centralmacatuba

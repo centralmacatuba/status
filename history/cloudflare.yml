@@ -1,7 +1,7 @@
-url: https://cdn.r2.centralmacatuba.qzz.io/status.txt$PREVIEW_TOKEN
+url: https://cdn.r2.centralmacatuba.qzz.io/status.txt
 status: up
 code: 200
-responseTime: 77
-lastUpdated: 2026-12-26T14:32:36.634Z
+responseTime: 276
+lastUpdated: 2026-12-26T14:34:54.016Z
 startTime: 2026-01-25T19:26:49.189Z
 generator: Upptime <https://github.com/upptime/upptime>

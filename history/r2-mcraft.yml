@@ -1,7 +1,7 @@
-url: https://mcraft.r2.centralmacatuba.qzz.io/status.txt$PREVIEW_TOKEN
+url: https://mcraft.r2.centralmacatuba.qzz.io/status.txt
 status: up
 code: 200
-responseTime: 46
-lastUpdated: 2026-12-26T14:32:50.672Z
+responseTime: 280
+lastUpdated: 2026-12-26T14:35:09.736Z
 startTime: 2026-10-02T18:39:38.685Z
 generator: Upptime <https://github.com/upptime/upptime>

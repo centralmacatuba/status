@@ -4,16 +4,16 @@ repo: status # The name of this repository
 
 sites:
   - name: Site principal
-    url: "https://centralmacatuba.qzz.io/$PREVIEW_TOKEN"
+    url: "https://centralmacatuba.qzz.io"
     slug: principal
   - name: Site principal (segundario)
-    url: "https://centralmacatuba.dpdns.org/$PREVIEW_TOKEN"
+    url: "https://centralmacatuba.dpdns.org"
     slug: segundario
   - name: Central Macatuba - CDN
-    url: "https://cdn.centralmacatuba.qzz.io/$PREVIEW_TOKEN"
+    url: "https://cdn.centralmacatuba.qzz.io"
     slug: cdn
   - name: Central Macatuba - CDN (R2) 
-    url: "https://cdn.r2.centralmacatuba.qzz.io/status.txt$PREVIEW_TOKEN"
+    url: "https://cdn.r2.centralmacatuba.qzz.io/status.txt"
     slug: cloudflare # r2-cdn
   - name: Central Macatuba - Fórum
     url: https://centralmacatuba.discourse.group
@@ -32,25 +32,25 @@ sites:
     url: https://websocket.centralmacatuba.qzz.io
     slug: websocket
   - name: Central Macatuba - WebSub HUB
-    url: "https://websub.centralmacatuba.qzz.io/health$PREVIEW_TOKEN"
+    url: "https://websub.centralmacatuba.qzz.io/health"
     slug: websub
   - name: API Privada
-    url: "$API_PRIVADA_URL/$PREVIEW_TOKEN"
+    url: "$API_PRIVADA_URL"
     slug: api-privda
   - name: API Publica
-    url: "https://publica.api.centralmacatuba.qzz.io/$PREVIEW_TOKEN"
+    url: "https://publica.api.centralmacatuba.qzz.io"
     slug: api-publica
   - name: "@centralmacatuba/api - Documentação"
     url: https://sdk.centralmacatuba.qzz.io
     slug: api-sdk
   - name: Central Macatuba - MCP
-    url: "https://mcp.centralmacatuba.qzz.io/$PREVIEW_TOKEN"
+    url: "https://mcp.centralmacatuba.qzz.io"
     slug: mcp
   - name: "@centralmacatuba/mcp - Documentação"
     url: https://docs.mcp.centralmacatuba.qzz.io
     slug: mcp-docs
   - name: Central Macatuba - ID
-    url: "https://id.centralmacatuba.qzz.io/$PREVIEW_TOKEN"
+    url: "https://id.centralmacatuba.qzz.io"
     slug: id
   - name: Central Macatuba - ID (Documentação)
     url: https://docs.id.centralmacatuba.qzz.io
@@ -73,9 +73,10 @@ sites:
     url: relay.eaglercraft.centralmacatuba.qzz.io
     port: 443
     slug: eaglercraft-relay
-  - name: Central Macatuba - EaglerCraft Wisp
-    url: https://wisp.eaglercraft.centralmacatuba.qzz.io/healthz
-    slug: eaglercraft-wisp
+#  - name: Central Macatuba - EaglerCraft Wisp
+#    url: https://wisp.eaglercraft.centralmacatuba.qzz.io/healthz
+#    slug: eaglercraft-wisp
+#    # Fora do monitoramento por decisão do usuário (26/12/2026).
 #  - name: Central Macatuba - Mcraft
 #    check: "tcp-ping"
 #    url: mcraft.centralmacatuba.qzz.io
@@ -87,29 +88,30 @@ sites:
 #    port: 443
 #    slug: mcraft-proxy
   - name: Central Macatuba - Mcraft Proxy Texture
-    url: "https://texture.proxy.mcraft.centralmacatuba.qzz.io/$PREVIEW_TOKEN"
+    url: "https://texture.proxy.mcraft.centralmacatuba.qzz.io"
     slug: mcraft-proxy-texture
   - name: Central Macatuba - Mcraft Maps
-    url: "https://maps.mcraft.centralmacatuba.qzz.io/$PREVIEW_TOKEN"
+    url: "https://maps.mcraft.centralmacatuba.qzz.io"
     slug: mcraft-maps
   - name: Central Macatuba - Mcraft (R2)
-    url: "https://mcraft.r2.centralmacatuba.qzz.io/status.txt$PREVIEW_TOKEN"
+    url: "https://mcraft.r2.centralmacatuba.qzz.io/status.txt"
     slug: r2-mcraft
   - name: Central Macatuba - Mcraft Network
-    url: "https://network.mcraft.centralmacatuba.qzz.io/$PREVIEW_TOKEN"
+    url: "https://network.mcraft.centralmacatuba.qzz.io"
     slug: mcraft-network
   - name: Central Macatuba - Mcraft Signal
-    url: "https://signal.mcraft.centralmacatuba.qzz.io/health$PREVIEW_TOKEN"
+    url: "https://signal.mcraft.centralmacatuba.qzz.io/health"
     slug: mcraft-signal
   - name: Central Macatuba - Mcraft Mods
-    url: "https://mods.mcraft.centralmacatuba.qzz.io/$PREVIEW_TOKEN"
+    url: "https://mods.mcraft.centralmacatuba.qzz.io"
     slug: mcraft-mods
   - name: Central Macatuba - Mcraft P2P
     url: https://p2p.mcraft.centralmacatuba.qzz.io/health
     slug: mcraft-p2p
-  - name: Central Macatuba - Mcraft P2P (PeerJS Legado)
-    url: https://p2p-peerjs.mcraft.centralmacatuba.qzz.io/health
-    slug: mcraft-p2p-peerjs
+#  - name: Central Macatuba - Mcraft P2P (PeerJS Legado)
+#    url: https://p2p-peerjs.mcraft.centralmacatuba.qzz.io/health
+#    slug: mcraft-p2p-peerjs
+#    # Fora do monitoramento por decisão do usuário (26/12/2026).
 #  - name: Central Macatuba - Jogos EE
 #    url: https://jogosee.centralmacatuba.qzz.io
 #    slug: jogosee
@@ -139,12 +141,11 @@ sites:
     url: https://discord.centralmacatuba.qzz.io
     slug: discord-bot
   - name: Central Macatuba - Teste
-    url: "https://teste.centralmacatuba.dpdns.org/$PREVIEW_TOKEN"
+    url: "https://teste.centralmacatuba.dpdns.org"
     slug: teste
 
 secrets:
   - API_PRIVADA_URL
-  - PREVIEW_TOKEN
 
 assignees:
   - centralmacatuba

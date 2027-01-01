@@ -140,7 +140,7 @@ secrets:
   - ADMIN_URL
 
 assignees:
-  - centralmacatuba
+  - centralmacatubaBOT
   - desenvolvedor-ee
   - desenvolvedoree-bot
     
